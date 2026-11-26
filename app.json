@@ -1,0 +1,33 @@
+{
+  "id": "filex",
+  "recipe": "filex-v1",
+  "version": "0.61.3.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-filex#readme",
+  "official": "https://github.com/BRF-Tech/filex",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "FileX",
+      "auth": "BRF Tech and contributors",
+      "descript": "Browse and manage files in a dedicated NAS directory through a self-hosted web interface.",
+      "important": "Use port 19152 on a trusted network. Retrieve the initial password from the container's protected data directory.",
+      "release_note": "Initial TOS package for FileX 0.61.3."
+    },
+    "zh-cn": {
+      "name": "FileX",
+      "auth": "BRF Tech 及贡献者",
+      "descript": "通过自托管网页浏览和管理 NAS 上专用目录中的文件。",
+      "important": "请在可信网络使用 19152 端口，从容器受保护的数据目录读取初始密码。",
+      "release_note": "FileX 0.61.3 的首个 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "FileX",
+      "auth": "BRF Tech 及貢獻者",
+      "descript": "透過自託管網頁瀏覽和管理 NAS 上專用目錄中的檔案。",
+      "important": "請在可信網絡使用 19152 連接埠，從容器受保護的資料目錄讀取初始密碼。",
+      "release_note": "FileX 0.61.3 的首個 TOS 安裝套件。"
+    }
+  }
+}
